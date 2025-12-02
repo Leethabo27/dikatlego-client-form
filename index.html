@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dikatlego Engineering – Client Intake Form</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    :root {
+      --bg-color: rgba(255,255,255,0.9);
+      --text-color: #222;
+      --accent: rgb(255, 183, 0);
+    }
+    [data-theme="dark"] {
+      --bg-color: rgba(0,0,0,0.85);
+      --text-color: #f2f2f2;
+      --accent: #ffcc33;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--text-color);
+      background: url('background.png') no-repeat center center/cover;
+    }
+
+    .overlay {
+      background: var(--bg-color);
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: var(--accent);
+    }
+
+    .logo {
+      width: 120px;
+      display: block;
+      margin: 0 auto 10px auto;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    .checkbox-group {
+      margin-top: 10px;
+    }
+
+    .checkbox-group input { width: auto; }
+
+    button {
+      width: 100%;
+      padding: 15px;
+      margin-top: 25px;
+      background: var(--accent);
+      border: none;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 8px;
+    }
+
+    .toggle-theme {
+      position: fixed;
+      top: 15px;
+      right: 20px;
+      cursor: pointer;
+      background: var(--bg-color);
+      padding: 10px 14px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    }
+
+    .icon {
+      width: 22px;
+      height: 22px;
+    }
+
+    footer {
+      text-align: center;
+      margin: 20px;
+      font-weight: bold;
+      color: white;
+      font-style: italic;
+    }
+
+    @media (max-width: 600px) {
+      .overlay {
+        margin: 10px;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="toggle-theme" onclick="toggleTheme()">
+  <i id="sunIcon" class="fas fa-sun icon" aria-hidden="true"></i>
+  <i id="moonIcon" class="fas fa-moon icon" aria-hidden="true" style="display:none;"></i>
+</div>
+
+  <style>
+    .icon { font-size: 20px; color: var(--accent); }
+    [data-theme="dark"] .icon { color: var(--accent); }
+  </style>
+
+<div class="overlay">
+  <img src="Christmas shop logo.png" class="logo" />
+  <h1>Architectural House Plan Design – Client Intake Form</h1>
+
+  <form>
+    <label>Full Name</label>
+    <input type="text" required />
+
+    <label>Address</label>
+    <input type="text" />
+
+    <label>Phone Number</label>
+    <input type="tel" />
+
+    <label>Email</label>
+    <input type="email" />
+
+    <label>Preferred Method of Contact</label>
+    <select>
+      <option>Phone</option>
+      <option>Email</option>
+      <option>WhatsApp</option>
+    </select>
+
+    <label>Project Address / Location</label>
+    <input type="text" />
+
+    <label>Type of Project</label>
+    <div class="checkbox-group">
+      <input type="checkbox" /> New Home<br>
+      <input type="checkbox" /> Renovation / Extension<br>
+      <input type="checkbox" /> Garage / Outbuilding<br>
+      <input type="checkbox" /> Other
+    </div>
+
+    <label>Is the property owned?</label>
+    <select>
+      <option>Yes</option>
+      <option>No</option>
+    </select>
+
+    <label>Intended Use</label>
+    <div class="checkbox-group">
+      <input type="checkbox" /> Family Home<br>
+      <input type="checkbox" /> Rental Property<br>
+      <input type="checkbox" /> Holiday Home<br>
+      <input type="checkbox" /> Other
+    </div>
+
+    <label>Preferred Architectural Style</label>
+    <input type="text" />
+
+    <label>Number of Floors</label>
+    <select>
+      <option>Single-storey</option>
+      <option>Double-storey</option>
+    </select>
+
+    <label>Approximate House Size (sqm)</label>
+    <input type="number" />
+
+    <label>Number of Bedrooms</label>
+    <input type="number" />
+
+    <label>Number of Bathrooms</label>
+    <input type="number" />
+
+    <label>Other Spaces Required</label>
+    <div class="checkbox-group">
+      <input type="checkbox" /> Kitchen<br>
+      <input type="checkbox" /> Dining Room<br>
+      <input type="checkbox" /> Living Room<br>
+      <input type="checkbox" /> TV/Family Room<br>
+      <input type="checkbox" /> Home Office<br>
+      <input type="checkbox" /> Garage<br>
+      <input type="checkbox" /> Patio/Braai Area<br>
+      <input type="checkbox" /> Staff Quarters<br>
+      <input type="checkbox" /> Laundry/Scullery<br>
+    </div>
+
+    <label>Do you have a site plan/title deed/survey?</label>
+    <select>
+      <option>Yes</option>
+      <option>No</option>
+    </select>
+
+    <label>Zoning Information</label>
+    <textarea rows="2"></textarea>
+
+    <label>Specific Site Conditions</label>
+    <textarea rows="2"></textarea>
+
+    <label>Estimated Construction Budget</label>
+    <input type="text" />
+
+    <label>Expected Start Date</label>
+    <input type="date" />
+
+    <label>Target Completion Date</label>
+    <input type="date" />
+
+    <label>Upload Attachments</label>
+    <input type="file" />
+
+    <button type="submit">Submit Form</button>
+  </form>
+</div>
+
+<footer>Success is our only option, failure is not.</footer>
+
+<script>
+  function toggleTheme() {
+    const body = document.body;
+    const sun = document.getElementById('sunIcon');
+    const moon = document.getElementById('moonIcon');
+
+    const isDark = body.getAttribute('data-theme') === 'dark';
+    body.setAttribute('data-theme', isDark ? 'light' : 'dark');
+
+    sun.style.display = isDark ? 'block' : 'none';
+    moon.style.display = isDark ? 'none' : 'block';
+  }
+</script>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/27659415331?text=Hello%20Dikatlego%20Engineering,%20I%20would%20like%20to%20submit%20my%20client%20intake%20form." class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp wa-icon"></i>
+
+  <style>
+    .whatsapp-float {
+position: fixed;
+bottom: 25px;
+right: 25px;
+background: #25D366;
+width: 60px;
+height: 60px;
+border-radius: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+z-index: 9999;
+}
+.wa-icon { font-size: 35px; color: #fff; }
+  </style>
+
+</body>
+</html>
